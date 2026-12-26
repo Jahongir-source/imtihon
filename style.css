@@ -1,83 +1,99 @@
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background-color: #f0f2f5;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-  margin: 0;
+    font-family: sans-serif;
+    background: #f5f5f5;
+    margin: 0;
 }
 
-.quiz-container {
-  background: #ffffff;
-  width: 100%;
-  height: 400px;
-  max-width: 550px;
-  padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+header {
+    background: #222;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.header {
-  display: flex;
-  justify-content: space-between;
-  font-weight: bold;
-  color: #555;
-  margin-bottom: 15px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid #eee;
+header input {
+    padding: 8px;
+    width: 200px;
 }
 
-.image-box img {
-  width: 100%;
-  max-height: 220px;
-  object-fit: contain;
-  border-radius: 8px;
-  margin-bottom: 15px;
+.filters {
+    text-align: center;
+    margin: 15px;
 }
 
-h3 {
-  margin-top: 0;
-  color: #222;
+.filters button {
+    padding: 8px 15px;
+    margin: 0 5px;
+    cursor: pointer;
 }
 
-.option {
-  display: block;
-  width: 100%;
-  padding: 12px 15px;
-  margin: 10px 0;
-  font-size: 16px;
-  text-align: left;
-  background-color: #f8f9fa;
-  border: 2px solid #dee2e6;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: 0.2s;
+#statusMessage {
+    text-align: center;
+    color: red;
 }
 
-.option:hover:not(:disabled) {
-  background-color: #e9ecef;
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
 }
 
-.option:disabled {
-  cursor: default;
+.products-grid {
+    flex: 3;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
 }
 
-.correct {
-  background-color: #28a745 !important;
-  color: white;
-  border-color: #28a745 !important;
+.card, .cart-box {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
 
-.wrong {
-  background-color: #dc3545 !important;
-  color: white;
-  border-color: #dc3545 !important;
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
 }
 
-.result {
-  text-align: center;
-  font-size: 18px;
-  font-weight: bold;
-  margin-top: 20px;
+.card button, .order-btn {
+    width: 100%;
+    padding: 8px;
+    background: #007bff;
+    color: white;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.order-btn {
+    background: #28a745;
+}
+
+.cart-box {
+    flex: 1;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.delete-btn {
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
 }

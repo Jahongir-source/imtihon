@@ -1,26 +1,40 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Avtotest YHQ Imtihoni</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Erkaklar - Kiyim Do'koni</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="quiz-container">
-    <div class="header">
-      <span id="question-number">Savol: 1 / 20</span>
-      <span id="timer">Vaqt: 20:00</span>
+    <header>
+        <h1>Erkaklar kiyim dokoni 👔</h1>
+        <input type="text" id="searchInput" placeholder="Qidirish..." oninput="filterProducts()">
+    </header>
+
+    <div class="filters">
+        <button onclick="filterByPrice('all')">Barchasi</button>
+        <button onclick="filterByPrice('cheap')">50$ gacha</button>
+        <button onclick="filterByPrice('expensive')">50$ dan yuqori</button>
     </div>
 
-    <div id="image-box" class="image-box"></div>
-    
-    
-    <div id="options" class="options"></div>
-    <div id="result" class="result"></div>
-  </div>
+    <p id="statusMessage"></p>
 
-  <script src="script.js"></script>
+    <div class="container">
+        <div id="productsList" class="products-grid"></div>
+
+        <div class="cart-box">
+            <h2>Savatcha 🛒</h2>
+            <div id="cartList"></div>
+            <h3>Jami: <span id="totalPrice">0</span> $</h3>
+            <button onclick="checkout()" class="order-btn">Buyurtma berish</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>API manbasi: <a href="https://fakestoreapi.com" target="_blank">Fake Store API</a></p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
